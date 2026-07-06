@@ -1,0 +1,19 @@
+<style>
+  .login-panel {
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.97);
+    box-shadow: 0 16px 46px rgba(23, 32, 51, 0.16);
+    border: 1px solid rgba(216, 225, 239, 0.9);
+  }
+
+  .login-form {
+    padding: 26px 22px;
+  }
+
+  .ant-btn-primary,
+  button[type="submit"] {
+    border-radius: 10px;
+    background: #2563eb;
+    border-color: #2563eb;
+  }
+</style>

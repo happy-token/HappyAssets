@@ -1,0 +1,32 @@
+<style>
+  .login-panel {
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 22px 70px rgba(23, 32, 51, 0.16);
+    border: 1px solid rgba(216, 225, 239, 0.9);
+    overflow: hidden;
+  }
+
+  .login-form {
+    padding: 34px;
+  }
+
+  .login-panel img[alt="logo"],
+  .login-panel .logo {
+    max-width: 240px;
+  }
+
+  .ant-btn-primary,
+  button[type="submit"] {
+    border-radius: 10px;
+    background: #2563eb;
+    border-color: #2563eb;
+    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.24);
+  }
+
+  .ant-input,
+  .ant-input-affix-wrapper,
+  .ant-select-selector {
+    border-radius: 10px !important;
+  }
+</style>

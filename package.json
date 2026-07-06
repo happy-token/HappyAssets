@@ -1,0 +1,13 @@
+{
+  "name": "happy-assets",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Static brand assets for Happy Token services.",
+  "scripts": {
+    "deploy": "wrangler pages deploy public --project-name happy-assets",
+    "deploy:prod": "wrangler pages deploy public --project-name happy-assets --branch main"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

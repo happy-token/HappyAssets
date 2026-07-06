@@ -1,0 +1,41 @@
+<svg width="2400" height="1500" viewBox="0 0 2400 1500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Happy Token login background</title>
+  <desc id="desc">A clean abstract background for the Happy Token Casdoor login page.</desc>
+  <defs>
+    <linearGradient id="sky" x1="250" y1="90" x2="2050" y2="1500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FBFF"/>
+      <stop offset="0.46" stop-color="#EAF2FF"/>
+      <stop offset="1" stop-color="#E9FFF5"/>
+    </linearGradient>
+    <linearGradient id="band1" x1="380" y1="170" x2="2210" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35C5FF" stop-opacity="0.64"/>
+      <stop offset="0.5" stop-color="#6F7BFF" stop-opacity="0.52"/>
+      <stop offset="1" stop-color="#23C979" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="band2" x1="170" y1="1220" x2="1850" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#23C979" stop-opacity="0.34"/>
+      <stop offset="0.48" stop-color="#35C5FF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#8E5CFF" stop-opacity="0.30"/>
+    </linearGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+    <pattern id="grid" width="84" height="84" patternUnits="userSpaceOnUse">
+      <path d="M84 0H0V84" stroke="#9DB0C8" stroke-opacity="0.16" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="2400" height="1500" fill="url(#sky)"/>
+  <rect width="2400" height="1500" fill="url(#grid)"/>
+  <g filter="url(#blur)">
+    <ellipse cx="1850" cy="290" rx="410" ry="210" fill="#35C5FF" fill-opacity="0.34"/>
+    <ellipse cx="2040" cy="980" rx="470" ry="290" fill="#23C979" fill-opacity="0.24"/>
+    <ellipse cx="680" cy="1260" rx="540" ry="240" fill="#8E5CFF" fill-opacity="0.16"/>
+  </g>
+  <path d="M-90 900C296 674 555 705 878 780C1199 855 1475 973 1835 778C2057 658 2244 453 2494 466V927C2209 944 1980 1128 1705 1205C1332 1309 1054 1183 742 1106C444 1033 220 1058 -90 1263V900Z" fill="url(#band2)"/>
+  <path d="M368 122C742 140 1000 326 1299 409C1611 495 1873 419 2205 198L2528 198V491C2259 611 2039 723 1761 728C1483 733 1277 610 1032 535C737 445 515 461 216 568L-44 568V323C90 212 220 115 368 122Z" fill="url(#band1)"/>
+  <g opacity="0.28">
+    <path d="M1962 224L2031.282 264V344L1962 384L1892.718 344V264L1962 224Z" fill="#172033"/>
+    <path d="M2128 786L2184.292 818.5V883.5L2128 916L2071.708 883.5V818.5L2128 786Z" fill="#172033"/>
+    <path d="M420 1074L484.952 1111.5V1186.5L420 1224L355.048 1186.5V1111.5L420 1074Z" fill="#172033"/>
+  </g>
+</svg>

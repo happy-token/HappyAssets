@@ -1,0 +1,12 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Happy Token">
+  <defs>
+    <linearGradient id="g" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35C5FF"/>
+      <stop offset="0.52" stop-color="#6F7BFF"/>
+      <stop offset="1" stop-color="#23C979"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#F7F9FC"/>
+  <path d="M32 5L55.383 18.5V45.5L32 59L8.617 45.5V18.5L32 5Z" fill="url(#g)"/>
+  <path d="M21 33C21 24.947 26.657 20 34.086 20C39.768 20 44.557 22.953 46.209 27.963H38.739C37.727 26.032 36.008 25.105 34.008 25.105C30.598 25.105 28.326 27.904 28.326 33C28.326 38.096 30.598 40.895 34.008 40.895C36.008 40.895 37.727 39.968 38.739 38.037H46.209C44.557 43.047 39.768 46 34.086 46C26.657 46 21 41.053 21 33Z" fill="white"/>
+</svg>
