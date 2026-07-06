@@ -8,28 +8,22 @@ Logo 和 Favicon 使用 `~/workspace/document/icons/TokenUsage/icon.svg` 中的 
 
 ## 资产地址
 
-当前已验证可用地址：
+推荐使用自定义域名：
 
 ```text
-https://happy-assets.pages.dev/auth/logo.svg
-https://happy-assets.pages.dev/auth/favicon.svg
-https://happy-assets.pages.dev/auth/login-bg.svg?v=happyapi-20260706
-https://happy-assets.pages.dev/auth/login-bg-mobile.svg?v=happyapi-20260706
-https://happy-assets.pages.dev/auth/snippets/form.css
-https://happy-assets.pages.dev/auth/snippets/form-mobile.css
-https://happy-assets.pages.dev/auth/snippets/side-panel.html
+https://assets.happy-token.cn/auth/logo.svg
+https://assets.happy-token.cn/auth/favicon.svg
+https://assets.happy-token.cn/auth/login-bg.svg?v=happyapi-20260706
+https://assets.happy-token.cn/auth/login-bg-mobile.svg?v=happyapi-20260706
+https://assets.happy-token.cn/auth/snippets/form.css
+https://assets.happy-token.cn/auth/snippets/form-mobile.css
+https://assets.happy-token.cn/auth/snippets/side-panel.html
 ```
 
-已申请绑定的自定义域名：
+Cloudflare Pages 备用地址：
 
 ```text
-https://assets.happy-token.cn
-```
-
-如果该域名在 Cloudflare Pages 中显示为 `active`，可以把下面所有 `https://happy-assets.pages.dev` 替换成：
-
-```text
-https://assets.happy-token.cn
+https://happy-assets.pages.dev
 ```
 
 ## 配置 Application 基础品牌
@@ -50,9 +44,9 @@ Applications -> 选择目标应用 -> Basic
 
 ```text
 Display name: Happy Token
-Logo: https://happy-assets.pages.dev/auth/logo.svg
+Logo: https://assets.happy-token.cn/auth/logo.svg
 Title: Happy Token
-Favicon: https://happy-assets.pages.dev/auth/favicon.svg
+Favicon: https://assets.happy-token.cn/auth/favicon.svg
 Home: 对应业务首页，例如 https://image.happy-token.cn
 Description: Secure access for Happy Token services.
 ```
@@ -74,8 +68,8 @@ Applications -> 选择目标应用 -> UI Customization
 填写：
 
 ```text
-Background URL: https://happy-assets.pages.dev/auth/login-bg.svg?v=happyapi-20260706
-Background URL Mobile: https://happy-assets.pages.dev/auth/login-bg-mobile.svg?v=happyapi-20260706
+Background URL: https://assets.happy-token.cn/auth/login-bg.svg?v=happyapi-20260706
+Background URL Mobile: https://assets.happy-token.cn/auth/login-bg-mobile.svg?v=happyapi-20260706
 Form position: Center
 Theme: Custom
 Primary color: #2563EB
@@ -93,7 +87,7 @@ Form position: Enable side panel
 Side panel HTML: 填入 public/auth/snippets/side-panel.html 的内容
 ```
 
-注意：`side-panel.html` 默认引用 `https://happy-assets.pages.dev`。自定义域名生效后，可以整体替换成 `https://assets.happy-token.cn`。
+注意：`side-panel.html` 默认引用 `https://assets.happy-token.cn`。如果自定义域名临时不可用，可整体替换成 `https://happy-assets.pages.dev`。
 
 ## 验证
 
@@ -110,8 +104,8 @@ Logo 正常显示
 也可以先直接访问资产 URL：
 
 ```bash
-curl -I https://happy-assets.pages.dev/auth/logo.svg
-curl -I 'https://happy-assets.pages.dev/auth/login-bg.svg?v=happyapi-20260706'
+curl -I https://assets.happy-token.cn/auth/logo.svg
+curl -I 'https://assets.happy-token.cn/auth/login-bg.svg?v=happyapi-20260706'
 ```
 
 期望返回 `200`，并且 `content-type` 是 `image/svg+xml`。
