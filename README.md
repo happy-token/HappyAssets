@@ -34,9 +34,10 @@ npm install
 npm run deploy:prod
 ```
 
-Production Pages URL:
+Production URLs:
 
 ```text
+https://assets.happy-token.cn
 https://happy-assets.pages.dev
 ```
 
