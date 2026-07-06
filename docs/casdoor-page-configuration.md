@@ -4,6 +4,8 @@
 
 Logo 和 Favicon 使用 `~/workspace/document/icons/TokenUsage/icon.svg` 中的 Happy Token 黄色笑脸 token 标识。
 
+登录背景跟 `~/workspace/HappyAPIWeb` 当前首页保持一致：暖白底色、低对比细网格、轻微噪声，以及来自首页 `AnimatedSphere` 的字符球体视觉。
+
 ## 资产地址
 
 当前已验证可用地址：
@@ -11,8 +13,8 @@ Logo 和 Favicon 使用 `~/workspace/document/icons/TokenUsage/icon.svg` 中的 
 ```text
 https://happy-assets.pages.dev/auth/logo.svg
 https://happy-assets.pages.dev/auth/favicon.svg
-https://happy-assets.pages.dev/auth/login-bg.svg
-https://happy-assets.pages.dev/auth/login-bg-mobile.svg
+https://happy-assets.pages.dev/auth/login-bg.svg?v=happyapi-20260706
+https://happy-assets.pages.dev/auth/login-bg-mobile.svg?v=happyapi-20260706
 https://happy-assets.pages.dev/auth/snippets/form.css
 https://happy-assets.pages.dev/auth/snippets/form-mobile.css
 https://happy-assets.pages.dev/auth/snippets/side-panel.html
@@ -72,8 +74,8 @@ Applications -> 选择目标应用 -> UI Customization
 填写：
 
 ```text
-Background URL: https://happy-assets.pages.dev/auth/login-bg.svg
-Background URL Mobile: https://happy-assets.pages.dev/auth/login-bg-mobile.svg
+Background URL: https://happy-assets.pages.dev/auth/login-bg.svg?v=happyapi-20260706
+Background URL Mobile: https://happy-assets.pages.dev/auth/login-bg-mobile.svg?v=happyapi-20260706
 Form position: Center
 Theme: Custom
 Primary color: #2563EB
@@ -109,7 +111,7 @@ Logo 正常显示
 
 ```bash
 curl -I https://happy-assets.pages.dev/auth/logo.svg
-curl -I https://happy-assets.pages.dev/auth/login-bg.svg
+curl -I 'https://happy-assets.pages.dev/auth/login-bg.svg?v=happyapi-20260706'
 ```
 
 期望返回 `200`，并且 `content-type` 是 `image/svg+xml`。

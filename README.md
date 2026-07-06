@@ -3,6 +3,9 @@
 Static brand assets for Happy Token services.
 
 The Happy Token mark is based on `~/workspace/document/icons/TokenUsage/icon.svg`.
+The login background follows the current `~/workspace/HappyAPIWeb` visual system:
+warm off-white surface, faint grid/noise, and the ASCII sphere motif from the
+homepage hero.
 
 ## Structure
 
