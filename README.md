@@ -2,6 +2,8 @@
 
 Static brand assets for Happy Token services.
 
+The Happy Token mark is based on `~/workspace/document/icons/TokenUsage/icon.svg`.
+
 ## Structure
 
 ```text

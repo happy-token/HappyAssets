@@ -2,6 +2,8 @@
 
 本文档说明如何把 HappyAssets 里的 Logo、Favicon、背景图和 CSS 配置到 Casdoor。
 
+Logo 和 Favicon 使用 `~/workspace/document/icons/TokenUsage/icon.svg` 中的 Happy Token 黄色笑脸 token 标识。
+
 ## 资产地址
 
 当前已验证可用地址：

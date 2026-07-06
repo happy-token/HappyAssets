@@ -1,12 +1,21 @@
-<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Happy Token">
+<svg width="1024" height="1024" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Happy Token">
   <defs>
-    <linearGradient id="g" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#35C5FF"/>
-      <stop offset="0.52" stop-color="#6F7BFF"/>
-      <stop offset="1" stop-color="#23C979"/>
+    <linearGradient id="bg" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0b429" />
+      <stop offset="100%" stop-color="#d99e22" />
     </linearGradient>
+    <clipPath id="squircle">
+      <rect x="2" y="2" width="36" height="36" rx="8" ry="8" />
+    </clipPath>
   </defs>
-  <rect width="64" height="64" rx="16" fill="#F7F9FC"/>
-  <path d="M32 5L55.383 18.5V45.5L32 59L8.617 45.5V18.5L32 5Z" fill="url(#g)"/>
-  <path d="M21 33C21 24.947 26.657 20 34.086 20C39.768 20 44.557 22.953 46.209 27.963H38.739C37.727 26.032 36.008 25.105 34.008 25.105C30.598 25.105 28.326 27.904 28.326 33C28.326 38.096 30.598 40.895 34.008 40.895C36.008 40.895 37.727 39.968 38.739 38.037H46.209C44.557 43.047 39.768 46 34.086 46C26.657 46 21 41.053 21 33Z" fill="white"/>
+
+  <rect x="2" y="2" width="36" height="36" rx="8" ry="8" fill="url(#bg)" />
+
+  <g clip-path="url(#squircle)">
+    <circle cx="14.375" cy="15.5" r="3.15" fill="white" />
+    <circle cx="25.625" cy="15.5" r="3.15" fill="white" />
+    <path d="M10.4375,22.25 Q20,31.25 29.5625,22.25"
+          stroke="white" stroke-width="3.6" stroke-linecap="round" fill="none" />
+    <rect x="18.3125" y="27.3125" width="3.375" height="6.1875" rx="1.6875" fill="white" />
+  </g>
 </svg>
