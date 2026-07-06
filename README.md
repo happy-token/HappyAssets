@@ -37,9 +37,12 @@ npm run deploy:prod
 Production URLs:
 
 ```text
-https://assets.happy-token.cn
 https://happy-assets.pages.dev
+https://assets.happy-token.cn
 ```
+
+`assets.happy-token.cn` is attached as a Cloudflare Pages custom domain. Use
+`happy-assets.pages.dev` until the custom domain status becomes active.
 
 Casdoor configuration instructions:
 
