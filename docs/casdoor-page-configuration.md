@@ -4,7 +4,7 @@
 
 Logo 和 Favicon 使用 `~/workspace/document/icons/TokenUsage/icon.svg` 中的 Happy Token 黄色笑脸 token 标识。
 
-登录背景跟 `~/workspace/HappyAPIWeb` 当前首页保持一致：暖白底色、低对比细网格、轻微噪声，以及来自首页 `AnimatedSphere` 的字符球体视觉。
+登录背景跟 `~/workspace/HappyAPIWeb` 当前主题保持一致：暖白底色、低对比细网格和轻微噪声，不使用球体动效。
 
 ## 资产地址
 
@@ -13,8 +13,8 @@ Logo 和 Favicon 使用 `~/workspace/document/icons/TokenUsage/icon.svg` 中的 
 ```text
 https://assets.happy-token.cn/auth/logo.svg
 https://assets.happy-token.cn/auth/favicon.svg
-https://assets.happy-token.cn/auth/login-bg.svg?v=happyapi-20260706
-https://assets.happy-token.cn/auth/login-bg-mobile.svg?v=happyapi-20260706
+https://assets.happy-token.cn/auth/login-bg-v4.svg
+https://assets.happy-token.cn/auth/login-bg-mobile-v4.svg
 https://assets.happy-token.cn/auth/snippets/form.css
 https://assets.happy-token.cn/auth/snippets/form-mobile.css
 https://assets.happy-token.cn/auth/snippets/side-panel.html
@@ -68,12 +68,12 @@ Applications -> 选择目标应用 -> UI Customization
 填写：
 
 ```text
-Background URL: https://assets.happy-token.cn/auth/login-bg.svg?v=happyapi-20260706
-Background URL Mobile: https://assets.happy-token.cn/auth/login-bg-mobile.svg?v=happyapi-20260706
+Background URL: https://assets.happy-token.cn/auth/login-bg-v4.svg
+Background URL Mobile: https://assets.happy-token.cn/auth/login-bg-mobile-v4.svg
 Form position: Center
 Theme: Custom
-Primary color: #2563EB
-Border radius: 10
+Primary color: #E6A91A
+Border radius: 12
 ```
 
 `Custom CSS` 填入 `public/auth/snippets/form.css` 的内容。
@@ -99,13 +99,22 @@ Logo 正常显示
 桌面背景正常显示
 手机宽度下移动背景正常显示
 登录按钮和输入框样式正常
+地址带 language=zh 时显示中文
+地址带 language=en 时显示英文
+```
+
+语言由 Casdoor 页面本身处理，HappyAssets 的背景和 CSS 不需要分别制作中文、英文版本。可用实际业务 OAuth 地址验证，在原地址最后分别加入：
+
+```text
+&language=zh
+&language=en
 ```
 
 也可以先直接访问资产 URL：
 
 ```bash
 curl -I https://assets.happy-token.cn/auth/logo.svg
-curl -I 'https://assets.happy-token.cn/auth/login-bg.svg?v=happyapi-20260706'
+curl -I 'https://assets.happy-token.cn/auth/login-bg-v4.svg'
 ```
 
 期望返回 `200`，并且 `content-type` 是 `image/svg+xml`。

@@ -16,6 +16,10 @@ public/
     favicon.svg
     login-bg.svg
     login-bg-mobile.svg
+    login-bg-v2.svg
+    login-bg-mobile-v2.svg
+    login-bg-v4.svg
+    login-bg-mobile-v4.svg
     snippets/
       form.css
       form-mobile.css

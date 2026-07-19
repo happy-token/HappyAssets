@@ -1,19 +1,165 @@
 <style>
+  :root {
+    --happy-ink: #211d18;
+    --happy-accent: #e6a91a;
+    --happy-line: rgba(62, 52, 42, 0.14);
+  }
+
   .login-panel {
-    border-radius: 14px;
-    background: rgba(255, 255, 255, 0.97);
-    box-shadow: 0 16px 46px rgba(23, 32, 51, 0.16);
-    border: 1px solid rgba(216, 225, 239, 0.9);
+    width: calc(100vw - 24px) !important;
+    max-width: 480px !important;
+    margin: 12px auto !important;
+    border: 1px solid rgba(79, 65, 50, 0.13);
+    border-radius: 18px !important;
+    background: rgba(255, 254, 250, 0.96) !important;
+    box-shadow: 0 18px 50px rgba(45, 36, 27, 0.14);
+    overflow: hidden;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
   }
 
   .login-form {
-    padding: 26px 22px;
+    width: 100% !important;
+    padding: 22px 18px 26px !important;
   }
 
-  .ant-btn-primary,
-  button[type="submit"] {
-    border-radius: 10px;
-    background: #2563eb;
-    border-color: #2563eb;
+  .login-panel img[alt="logo"],
+  .login-panel .logo {
+    max-width: min(190px, 62vw);
+  }
+
+  .login-form form.ant-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .login-form form.ant-form > * {
+    min-width: 0;
+    grid-column: 1 !important;
+  }
+
+  .login-form form.ant-form > div:not(:has(input)):not(:has(button)):not(:has(a)):not(:has(label)) {
+    display: none;
+  }
+
+  .login-form .ant-form-item {
+    margin-bottom: 15px;
+  }
+
+  .login-form .ant-form-item-row {
+    display: block !important;
+    margin-bottom: 15px;
+  }
+
+  .login-form .ant-form-item-label {
+    display: block !important;
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+    padding-bottom: 5px !important;
+    text-align: left !important;
+  }
+
+  .login-form .ant-form-item-control {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+    margin-inline-start: 0 !important;
+  }
+
+  .login-form .ant-form-item-label > label {
+    height: auto;
+    color: var(--happy-ink);
+    font-weight: 620;
+  }
+
+  .login-form .ant-form-item-label > label::after {
+    display: none;
+  }
+
+  .login-form .ant-input,
+  .login-form .ant-input-affix-wrapper,
+  .login-form .ant-select-selector,
+  .login-form .ant-btn {
+    min-height: 46px;
+    border-radius: 12px !important;
+  }
+
+  .login-form .ant-input,
+  .login-form .ant-input-affix-wrapper,
+  .login-form .ant-select-selector {
+    border-color: var(--happy-line) !important;
+    background: rgba(255, 255, 255, 0.88) !important;
+  }
+
+  .login-form .ant-input-affix-wrapper > .ant-input {
+    min-height: auto;
+    background: transparent !important;
+  }
+
+  .login-form .ant-input:focus,
+  .login-form .ant-input-focused,
+  .login-form .ant-input-affix-wrapper-focused {
+    border-color: var(--happy-accent) !important;
+    box-shadow: 0 0 0 3px rgba(230, 169, 26, 0.16) !important;
+  }
+
+  .login-form .signup-button.ant-btn-primary,
+  .login-form button.signup-button[type="submit"] {
+    width: 100%;
+    min-height: 48px;
+    border-color: var(--happy-ink) !important;
+    background: var(--happy-ink) !important;
+    color: #fffdf8 !important;
+    font-weight: 650;
+    box-shadow: 0 10px 22px rgba(33, 29, 24, 0.16) !important;
+  }
+
+  .login-form .ant-btn-primary:not(.signup-button) {
+    border-color: var(--happy-accent) !important;
+    background: var(--happy-accent) !important;
+    color: var(--happy-ink) !important;
+    font-weight: 620;
+  }
+
+  .login-form .ant-btn:disabled,
+  .login-form .ant-btn.ant-btn-disabled {
+    border-color: rgba(62, 52, 42, 0.1) !important;
+    background: rgba(62, 52, 42, 0.07) !important;
+    color: rgba(33, 29, 24, 0.38) !important;
+    box-shadow: none !important;
+  }
+
+  .login-form a {
+    color: #8b6000;
+    text-underline-offset: 3px;
+  }
+
+  @media (max-width: 360px) {
+    .login-panel {
+      width: calc(100vw - 16px) !important;
+      margin: 8px auto !important;
+      border-radius: 15px !important;
+    }
+
+    .login-form {
+      padding: 18px 14px 22px !important;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .login-panel {
+      animation: happy-mobile-panel-in 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+  }
+
+  @keyframes happy-mobile-panel-in {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
 </style>

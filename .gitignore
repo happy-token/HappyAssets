@@ -1,4 +1,5 @@
 node_modules/
 .wrangler/
+.codex-preview/
 .DS_Store
 npm-debug.log*
